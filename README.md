@@ -1,7 +1,6 @@
 # xjibaobao
 
-✨ **手机/微信直接点开玩**：https://li2686.github.io/xjibaobao/
-
+✨ **手机/微信直接点开玩**：github.com/cdy79368-oss/lili
 一棵基于 Three.js + 自定义 GLSL 着色器 + 离线 MediaPipe 手势识别打造的 **3D 星海碎钻圣诞树**，完全离线可用，无需联网、无需构建、拿到双击就能玩。
 
 ## 核心特性
@@ -23,7 +22,7 @@
 ## 3 秒快速上手
 
 - **微信分享**：直接发送上面的 GitHub Pages 链接，对方点击即可在手机浏览器中打开。
-- **公开网页托管**：`li2686/xjibaobao` 仓库主分支根目录由 GitHub Pages 自动发布；推送到 `main` 后页面会自动更新。
+- **公开网页托管**：`cdy79368-oss/lili` 仓库主分支根目录由 GitHub Pages 自动发布；推送到 `main` 后页面会自动更新。
 - **macOS**：直接双击 **`打开星钻圣诞树.command`**
 - **Windows**：直接双击 **`打开星钻圣诞树.bat`**
 - **静态部署（GitHub Pages / Netlify / Vercel）**：直接上传整个目录即可在线访问，访客通过网页内的「＋ 添加回忆照片」即可使用自己的本地相册（全部保存在访客本机浏览器）。
