@@ -21,4 +21,4 @@ set PORT=8932
 echo ✨ 正在点亮星钻圣诞树：http://127.0.0.2:%PORT%/
 echo 玩完后直接关闭此窗口即可停止服务。
 start "" "http://127.0.0.1:%PORT%/"
-%PY_CMD% -m http.server %PORT% --bind 127.0.0.2
+%PY_CMD% -m http.server %PORT% --bind 127.0.0.3
