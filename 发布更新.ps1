@@ -9,7 +9,7 @@ if (-not (Test-Path -LiteralPath ".git")) {
   throw "当前目录不是 Git 仓库：$PSScriptRoot"
 }
 
-$siteUrl = "https://li2686.github.io/xjibaobao/"
+$siteUrl = https://cdy79368-oss.github.io/lili/
 
 git add --all
 git diff --cached --quiet
