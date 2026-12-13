@@ -1,4 +1,4 @@
-# xjibaobao 发布规则
+#lili 发布规则
 
 - 公开页面：https://github.com/cdy79368-oss/lili
 - 公共仓库：[github.com/cdy79368-oss/lili]
