@@ -493,9 +493,9 @@ html, body {
     font-size: 16px;
   }
 
-  #gestureBtn,
+  /*#gestureBtn,
   #tabAudioBtn,
   #liveListenBtn {
     display: none;
-  }
+  }*/
 }
